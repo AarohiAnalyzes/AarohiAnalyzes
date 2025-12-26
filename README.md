@@ -1,7 +1,6 @@
-# Hi, I'm Aarohi 👋
+# Ciao, I'm Aarohi Mistry 👋
 
 I'm an **Aspiring Data Engineer** exploring the world of **Data Engineering and Big Data Analytics**.  
-I love turning data into insights and learning new tools.  
 
 ---
 
