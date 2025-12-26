@@ -1,6 +1,6 @@
 # Hi, I'm Aarohi 👋
 
-I'm an **aspiring Data Scientist** exploring the world of **Machine Learning, Python, and Data Analytics**.  
+I'm an **Aspiring Data Engineer** exploring the world of **Data Engineering and Big Data Analytics**.  
 I love turning data into insights and learning new tools.  
 
 ---
@@ -16,6 +16,7 @@ I love turning data into insights and learning new tools.
 
 ## 🌱 Currently Learning
 
+- Tools for Big Data Analytics
 - Machine Learning & Deep Learning   
 - Python libraries for Data Science
 - MongoDB
