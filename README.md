@@ -30,12 +30,12 @@
 
 ## 🛠️ Tech stack
 
-**Languages:** Python · SQL · R · JavaScript · HTML/CSS
-**Data & ML:** Pandas · NumPy · SciPy · Statsmodels · Scikit-learn · PyTorch · TensorFlow/Keras
-**NLP & LLMs:** Hugging Face Transformers · Sentence-BERT · Word2Vec · NLTK · Ollama · RAG evaluation · NLI
-**Visualization:** Matplotlib · Seaborn · Plotly · Streamlit · Power BI
-**Databases:** PostgreSQL · MongoDB
-**Tools:** Git · GitHub · Linux · Jupyter · Google Colab · Django · REST APIs · KNIME · OpenRefine · RStudio
+- **Languages:** Python · SQL · R · JavaScript · HTML/CSS
+- **Data & ML:** Pandas · NumPy · SciPy · Statsmodels · Scikit-learn · PyTorch · TensorFlow/Keras
+- **NLP & LLMs:** Hugging Face Transformers · Sentence-BERT · Word2Vec · NLTK · Ollama · RAG evaluation · NLI
+- **Visualization:** Matplotlib · Seaborn · Plotly · Streamlit · Power BI
+- **Databases:** PostgreSQL · MongoDB
+- **Tools:** Git · GitHub · Linux · Jupyter · Google Colab · Django · REST APIs · KNIME · OpenRefine · RStudio
 
 ---
 
