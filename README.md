@@ -1,7 +1,8 @@
 # Hi, I'm Aarohi Mistry 👋
 
 **M.Sc. Data Science @ University of Milano-Bicocca** · **B.E. Computer Engineering**
-Working on **trustworthy AI**: testing whether AI systems give reliable, well-supported answers.
+
+- Working on **trustworthy AI**: testing whether AI systems give reliable, well-supported answers.
 
 📍 Milan, Italy · 💼 Open to internships and junior roles in Data Science, AI and Software Quality
 
